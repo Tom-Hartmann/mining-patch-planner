@@ -1,6 +1,6 @@
 # Local fork for Factorio 2.1
 
-In Simple, select Substation or Big electric pole in the power pole menu. The Simple layout uses the selected quality for pole spacing and wire reach. The nine extra controls in Miscellaneous sync with Settings > Mod settings > Per player. Lamp RGB values range from 0 to 255.
+Select Substation or Big electric pole in any automatic layout. Pole spacing accounts for quality. Two-tile poles need wider gaps in dense layouts. The Pipe layout uses side connections for these poles. Blueprints keep their own pole positions and quality. The nine extra controls in Miscellaneous sync with Settings > Mod settings > Per player. Lamp RGB values range from 0 to 255.
 
 - Enable building protection in Simple to keep buildings, rails and earlier ghosts. The planner uses underground belts for short crossings and searches up to eight rows away for a detour around wider obstacles. Check belt and power connections when the planner warns of obstacles.
 - Set the Simple output count to 1 through 64 for adjacent station outputs. Zero selects automatic mode. Fewer outputs can limit production. Leave room for the splitter network. If placement fails, the original belts stay in place.
@@ -11,9 +11,11 @@ In Simple, select Substation or Big electric pole in the power pole menu. The Si
 - Select red or green wire for resource readings. Large gaps can split the network. For a single contiguous field, enable One patch reader. One central drill per connected group reads the whole field. If you connect separate groups later, each group will still report the full amount. Removing the reader stops that signal.
 - Enable ore filtering in the planner and set a preferred ore. If that ore is absent, the planner selects the most common ore.
 - Enable lamps and select a color. The color appears after construction.
-- With Space Age, Super Compact also supports big mining drills. Use express or turbo belts and medium electric poles or no poles.
+- With Space Age, Super Compact also supports big mining drills. Use express or turbo belts and poles with at least 9 tiles of wire reach, or omit poles. Compact Logistics uses chests and has no belt requirement.
 
 This local ZIP uses the upstream mod ID. A later upstream update can replace it. Keep a backup. Run tests/run.ps1 -Save <path> with a Space Age save that has a player at index 1.
+
+Add -LayoutPoles to the test command to run the pole and drill output checks across the seven additional layouts.
 
 Run tests/balance-geometry.lua from the repository root with 64-bit Lua 5.3 or later to verify connectivity and overlap for all wide balancers.
 

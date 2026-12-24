@@ -1,4 +1,12 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.7.28
+Date: 2026-12-24
+  Features:
+    - Select big electric poles or substations in all seven other automatic layouts.
+    - Adjust pole placement for quality in Compact, Super Compact, Pipe, Sparse and logistics layouts.
+  Bugfixes:
+    - Connect short-range poles across sparse rows and place logistics chests on drill outputs.
+---------------------------------------------------------------------------------------------------
 Version: 1.7.27
 Date: 2026-12-24
   Features:
