@@ -2,6 +2,10 @@
 
 In Simple, select Substation in the power pole menu. Use Settings > Mod settings > Per player for the extra options.
 
+- Enable building protection in Simple to keep buildings, rails and earlier ghosts. The planner uses underground belts for short crossings. Check belt and power connections when the planner warns of obstacles.
+- Set the Simple output count to 1 through 64 for adjacent station outputs. Zero selects automatic mode. Fewer outputs can limit production. Leave room for the splitter network. If placement fails, the original belts stay in place.
+- Enable double-ended rows in Simple for outputs on opposite sides. A row with one drill drop position keeps the selected direction. This mode takes priority over output count, merging, balancing and belt extension.
+- Scroll to the bottom of the planner and select Save defaults for new games. Clear defaults leaves your current choices in place. Blueprints and filters stay with the save. Factorio's per-save mod settings can affect whether defaults carry across games.
 - Enable output balancing for Simple. Keep 12 tiles clear past the outputs. The planner balances groups of two to four belts separately after merging. Five belts use groups of three and two. It balances whole belts. It keeps the original outputs if placement fails.
 - Set the module limit per drill. Zero fills all slots.
 - Select red or green wire for resource readings. Large gaps can split the network. Overlapping drills can count the same ore twice.

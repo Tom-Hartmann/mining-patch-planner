@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.7.25
+Date: 2026-12-24
+  Features:
+    - Simple can protect buildings, rails and ghosts and bridge short obstacles with underground belts.
+    - Set the number of adjacent output belts or split rows between opposite ends of the patch.
+    - Save planner defaults for new games. Scroll the planner on smaller screens.
+---------------------------------------------------------------------------------------------------
 Version: 1.7.24
 Date: 2026-12-24
   Features:
