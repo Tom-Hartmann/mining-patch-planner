@@ -1,7 +1,7 @@
 {
 	"name": "mining-patch-planner",
-	"version": "1.7.23",
-	"title": "Mining Patch Planner",
+	"version": "1.7.24",
+	"title": "Mining Patch Planner - Extended (local fork)",
 	"author": "Rimbas",
 	"factorio_version": "2.1",
 	"dependencies": ["base >= 2.1.0"],

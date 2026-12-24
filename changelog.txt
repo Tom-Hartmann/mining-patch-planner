@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.7.24
+Date: 2026-12-24
+  Features:
+    - Local fork. Simple supports substations and optional output balancing.
+    - Add per-player settings for module limits, drill circuits, lamp color and preferred ore.
+    - Support big mining drills in Super Compact.
+---------------------------------------------------------------------------------------------------
 Version: 1.7.23
 Date: 2026-12-13
   Features:
