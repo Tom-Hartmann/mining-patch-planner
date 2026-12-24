@@ -1,6 +1,6 @@
 # Local fork for Factorio 2.1
 
-In Simple, select Substation in the power pole menu. Use Settings > Mod settings > Per player for the extra options.
+In Simple, select Substation or Big electric pole in the power pole menu. The eight extra controls in Miscellaneous sync with Settings > Mod settings > Per player. Lamp RGB values range from 0 to 255.
 
 - Enable building protection in Simple to keep buildings, rails and earlier ghosts. The planner uses underground belts for short crossings. Check belt and power connections when the planner warns of obstacles.
 - Set the Simple output count to 1 through 64 for adjacent station outputs. Zero selects automatic mode. Fewer outputs can limit production. Leave room for the splitter network. If placement fails, the original belts stay in place.
