@@ -1,4 +1,15 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.7.27
+Date: 2026-12-24
+  Features:
+    - Balance up to 64 belts together on each side. Set the output count per side for double-ended layouts.
+    - Adjust Simple pole spacing to the selected quality and mining drill size.
+    - Route belts around wider obstacles when nearby space is available.
+    - Read an entire resource patch through one drill per connected group.
+    - Add German translations for the new controls.
+  Changes:
+    - Spread large placement checks, deconstruction orders and belt placement across multiple ticks.
+---------------------------------------------------------------------------------------------------
 Version: 1.7.26
 Date: 2026-12-24
   Features:
